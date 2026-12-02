@@ -142,7 +142,7 @@ export default function Footer() {
                 let href = "/";
                 if (key === "pos") href = "/pos-system-development";
                 else if (key === "onlineOrdering") href = "/online-ordering";
-                else if (key === "kitchenDisplay") href = "/menu-management";
+                else if (key === "kitchenDisplay") href = "/kundenportal";
                 else if (key === "qrMenu") href = "/qr-ordering";
                 else if (key === "reservationSystem") href = "/reservation-system";
                 else if (key === "printerIntegration") href = "/printer-integration";

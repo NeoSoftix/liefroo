@@ -55,7 +55,7 @@ const LINK_PATHS = {
   onlineOrdering: "/online-ordering",
   reservation: "/reservation-system",
   printer: "/printer-integration",
-  menuManagement: "/menu-management",
+  menuManagement: "/kundenportal",
   pricing: "/pricing",
 };
 

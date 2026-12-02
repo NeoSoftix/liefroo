@@ -4,7 +4,7 @@ export { default as MobileAppDevelopment } from "./MobileAppDevelopment";
 export { default as PrinterIntegration } from "./PrinterIntegration";
 export { default as POSSystemDevelopment } from "./POSSystemDevelopment";
 export { default as TechnicalSupport } from "./TechnicalSupport";
-export { default as MenuManagement } from "./MenuManagement";
+export { default as MenuManagement, MenuManagementRedirect } from "./MenuManagement";
 export { default as GoogleBusinessSEO } from "./GoogleBusinessSEO";
 export { default as MetaAds } from "./MetaAds";
 export { default as GoogleAds } from "./GoogleAds";

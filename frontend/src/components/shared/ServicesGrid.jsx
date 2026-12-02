@@ -16,7 +16,7 @@ import { useTranslation } from "react-i18next";
 import ServiceCard from "./ServiceCard";
 
 const serviceMeta = [
-  { icon: LayoutGrid, href: "/menu-management" },
+  { icon: LayoutGrid, href: "/kundenportal" },
   { icon: Search, href: "/online-ordering" },
   { icon: QrCode, href: "/qr-ordering" },
   { icon: Monitor, href: "/pos-system-development" },

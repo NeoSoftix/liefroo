@@ -13,8 +13,9 @@ import {
   LineChart,
 } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { Navigate } from "react-router-dom";
 import { ServicePage } from "../components/layout";
-import { Button, HighlightsBand, useGoToSection } from "../components/shared";
+import { Button, HighlightsBand, useGoToSection, useLocalizedPath } from "../components/shared";
 import { translateItems } from "../utils/translateItems";
 import serviceImage from "../assets/menumanagement.png";
 
@@ -48,7 +49,7 @@ export default function MenuManagement() {
   return (
     <ServicePage
       ns="menuManagement"
-      path="/menu-management"
+      path="/kundenportal"
       hero={{
         checklist: ["realTimeUpdates", "availability", "modifiers", "multiLocation"],
         features,
@@ -81,4 +82,9 @@ export default function MenuManagement() {
       }
     />
   );
+}
+
+// The page used to live at /menu-management; send old links to /kundenportal.
+export function MenuManagementRedirect() {
+  return <Navigate to={useLocalizedPath("/kundenportal")} replace />;
 }

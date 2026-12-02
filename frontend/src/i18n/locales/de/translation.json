@@ -50,7 +50,7 @@
       },
       "items": {
         "menuManagement": {
-          "title": "Menüverwaltung",
+          "title": "Kundenportal",
           "desc": "Artikel, Preise & Verfügbarkeit sofort aktualisieren."
         },
         "onlineOrdering": {
@@ -1875,13 +1875,13 @@
   },
   "menuManagement": {
     "seo": {
-      "title": "Digitale Menüverwaltung für moderne Restaurants",
+      "title": "Kundenportal für moderne Restaurants",
       "description": "Verwalten Sie Speisekarten, Preise und Kategorien zentral und verbessern Sie Effizienz sowie das Erlebnis Ihrer Gäste nachhaltig."
     },
     "hero": {
-      "badge": "Menüverwaltungssystem",
-      "headingLine1": "Menüverwaltungs-",
-      "headingLine2": "system",
+      "badge": "Kundenportal",
+      "headingLine1": "Kunden-",
+      "headingLine2": "portal",
       "description": "Ändern Sie Artikel, Preise, Fotos, Modifikatoren und Verfügbarkeit von einem Dashboard aus — synchronisiert mit Website, App und Kasse. Mehrere Menüs, Zeitregeln und Aktionen, ohne auf einen Entwickler zu warten.",
       "checklist": {
         "realTimeUpdates": "Echtzeit-Menü-Updates",
@@ -2820,7 +2820,7 @@
     "exploreMore": "Mehr erfahren",
     "items": [
       {
-        "title": "Menüverwaltung",
+        "title": "Kundenportal",
         "description": "Aktualisieren Sie Artikel, Preise & Verfügbarkeit sofort auf allen Plattformen.",
         "bullets": ["Einfache Menü-Updates", "Kategorien & Varianten", "Verfügbarkeitssteuerung"]
       },

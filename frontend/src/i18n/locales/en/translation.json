@@ -50,7 +50,7 @@
       },
       "items": {
         "menuManagement": {
-          "title": "Menu Management",
+          "title": "Customer Portal",
           "desc": "Update items, prices & availability instantly."
         },
         "onlineOrdering": {
@@ -1911,13 +1911,13 @@
   },
   "menuManagement": {
     "seo": {
-      "title": "Digital Restaurant Menu Management for Better Operations",
+      "title": "Customer Portal for Modern Restaurants",
       "description": "Easily manage menus, prices, categories, and updates from one platform while improving customer experience and restaurant efficiency."
     },
     "hero": {
-      "badge": "Menu Management System",
-      "headingLine1": "Menu Management",
-      "headingLine2": "System",
+      "badge": "Customer Portal",
+      "headingLine1": "Customer",
+      "headingLine2": "Portal",
       "description": "Change items, prices, photos, modifiers, and availability from one dashboard — synced to web, app, and POS. Multiple menus, time rules, and promos without waiting on a developer.",
       "checklist": {
         "realTimeUpdates": "Real-time menu updates",
@@ -2931,7 +2931,7 @@
     "exploreMore": "Explore Now",
     "items": [
       {
-        "title": "Menu Management",
+        "title": "Customer Portal",
         "description": "Update items, prices & availability instantly across all platforms.",
         "bullets": [
           "Easy menu updates",

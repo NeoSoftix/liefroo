@@ -21,7 +21,7 @@
       "onlineOrdering": { "title": "Online-Bestellung", "text": "Eigener Bestellshop für Lieferung und Abholung – ohne Provisionsgebühren an Plattformen." },
       "reservation": { "title": "Tischreservierung", "text": "Online-Reservierungen direkt in der Kasse, inklusive Bestätigung und Erinnerung." },
       "printer": { "title": "Druckerintegration", "text": "Kassenbons und Küchenbons drucken automatisch dort, wo sie gebraucht werden." },
-      "menuManagement": { "title": "Speisekartenverwaltung", "text": "Artikel, Varianten, Extras und Allergene einmal pflegen – überall aktuell." },
+      "menuManagement": { "title": "Kundenportal", "text": "Artikel, Varianten, Extras und Allergene einmal pflegen – überall aktuell." },
       "pricing": { "title": "Preise & Pakete", "text": "Kasse, TSE, Einrichtung und Support in einem Paket – ohne versteckte Kosten." }
     }
   },

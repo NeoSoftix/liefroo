@@ -21,7 +21,7 @@
       "onlineOrdering": { "title": "Online ordering", "text": "Your own ordering shop for delivery and pickup – without platform commission fees." },
       "reservation": { "title": "Table reservations", "text": "Online bookings directly in your POS, including confirmation and reminders." },
       "printer": { "title": "Printer integration", "text": "Customer and kitchen receipts print automatically wherever they are needed." },
-      "menuManagement": { "title": "Menu management", "text": "Maintain items, variants, extras and allergens once – up to date everywhere." },
+      "menuManagement": { "title": "Customer portal", "text": "Maintain items, variants, extras and allergens once – up to date everywhere." },
       "pricing": { "title": "Pricing & packages", "text": "POS, TSE, setup and support in one package – no hidden costs." }
     }
   },
