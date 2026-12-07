@@ -1875,90 +1875,75 @@
   },
   "menuManagement": {
     "seo": {
-      "title": "Kundenportal für moderne Restaurants",
-      "description": "Verwalten Sie Speisekarten, Preise und Kategorien zentral und verbessern Sie Effizienz sowie das Erlebnis Ihrer Gäste nachhaltig."
+      "title": "Liefro Kundenportal für Restaurants",
+      "description": "Im Liefro Kundenportal behalten Sie Umsatz und Bestellungen im Blick, verwalten Ihr Liefer- und Serviceteam, werten Bestellungen aus und pflegen Ihre Speisekarte."
     },
     "hero": {
       "badge": "Kundenportal",
-      "headingLine1": "Kunden-",
-      "headingLine2": "portal",
-      "description": "Ändern Sie Artikel, Preise, Fotos, Modifikatoren und Verfügbarkeit von einem Dashboard aus — synchronisiert mit Website, App und Kasse. Mehrere Menüs, Zeitregeln und Aktionen, ohne auf einen Entwickler zu warten.",
-      "checklist": {
-        "realTimeUpdates": "Echtzeit-Menü-Updates",
-        "availability": "Verfügbarkeits- & Preiskontrolle",
-        "modifiers": "Modifikatoren, Allergene & Ernährungsinfos",
-        "multiLocation": "Unterstützung mehrerer Standorte & Menüs"
+      "headingLine1": "Ihr Restaurantbetrieb",
+      "headingLine2": "in einem Portal",
+      "description": "Im Liefro Kundenportal behalten Sie Umsatz und Bestellungen im Blick, verwalten Ihr Liefer- und Serviceteam, werten Bestellungen aus und pflegen Ihre Speisekarte.",
+      "cta": "Dashboard ansehen"
+    },
+    "navigation": "Funktionen des Kundenportals",
+    "sections": {
+      "dashboard": {
+        "title": "Dashboard",
+        "description": "Verschaffen Sie sich einen Überblick über Umsatz und Bestellungen. Das Dashboard bündelt die Kennzahlen für den laufenden Betrieb und bietet Schnellzugriffe auf häufige Aufgaben.",
+        "points": [
+          "Sehen Sie Gesamtumsatz, Bestell- und Kundenzahl sowie den durchschnittlichen Bestellwert auf einen Blick.",
+          "Wechseln Sie zwischen heute, gestern, dieser Woche und der Monatsansicht, um die Umsatzentwicklung zu verfolgen.",
+          "Prüfen Sie Bestellstatus, aktuelle Bestellungen und beliebte Artikel und wechseln Sie direkt zur Bestellverwaltung."
+        ],
+        "imageAlt": "Restaurant-Dashboard mit Umsatzkennzahlen, Umsatzdiagramm und Bestellstatus"
       },
-      "cta": "So funktioniert's",
-      "features": {
-        "realTime": "Echtzeit-Updates",
-        "pricing": "Preise & Verfügbarkeit",
-        "modifiers": "Modifikatoren & Extras",
-        "multiLocation": "Mehrstandort-Support",
-        "multiMenu": "Mehrere Menüs"
-      }
-    },
-    "featureGrid": {
-      "items": {
-        "realTime": {
-          "title": "Echtzeit-Updates",
-          "desc": "Sofortige Änderungen über alle Kanäle."
-        },
-        "pricing": {
-          "title": "Preise & Verfügbarkeit",
-          "desc": "Steuern Sie Preise und Verfügbarkeit mühelos."
-        },
-        "modifiers": {
-          "title": "Modifikatoren & Extras",
-          "desc": "Verwalten Sie Optionen, Allergene & Ernährungspräferenzen."
-        },
-        "multiLocation": {
-          "title": "Mehrstandort-Support",
-          "desc": "Verwalten Sie mehrere Filialen von einem Dashboard aus."
-        },
-        "multiMenu": {
-          "title": "Mehrere Menüs",
-          "desc": "Erstellen Sie Menüs für verschiedene Zeiten, Bereiche oder Marken."
-        }
-      }
-    },
-    "process": {
-      "eyebrow": "So funktioniert's",
-      "heading": "Verwalten Sie Ihr Menü in Minuten.",
-      "steps": {
-        "addItems": {
-          "title": "Artikel hinzufügen",
-          "desc": "Fügen Sie Ihre Menüartikel und Fotos hinzu oder importieren Sie sie."
-        },
-        "setRules": {
-          "title": "Regeln festlegen",
-          "desc": "Legen Sie Verfügbarkeits-, Zeit- und Standortregeln fest."
-        },
-        "customize": {
-          "title": "Anpassen",
-          "desc": "Fügen Sie Modifikatoren, Allergene und Ernährungsinfos hinzu."
-        },
-        "publish": {
-          "title": "Veröffentlichen",
-          "desc": "Veröffentlichen und synchronisieren mit Website, App & Kasse."
-        },
-        "update": {
-          "title": "Jederzeit aktualisieren",
-          "desc": "Nehmen Sie jederzeit Änderungen vor — sofort überall sichtbar."
-        }
-      }
-    },
-    "dashboard": {
-      "eyebrow": "Leistungsstarkes Dashboard",
-      "headingLine1": "Ein Dashboard.",
-      "headingLine2": "Volle Kontrolle.",
-      "description": "Von Artikeln bis zu Aktionen — verwalten Sie alles über ein einziges, benutzerfreundliches Dashboard für Restaurants jeder Größe.",
-      "cta": "Dashboard entdecken",
-      "benefits": {
-        "dragDrop": "Drag & Drop-Neuanordnung",
-        "bulkEdits": "Massenaktualisierungen & Schnellbearbeitung",
-        "search": "Intelligente Suche & Filter",
-        "insights": "Detaillierte Leistungseinblicke"
+      "drivers": {
+        "title": "Fahrerverwaltung",
+        "description": "Pflegen Sie die Daten Ihres Lieferteams in einer durchsuchbaren Liste. So finden Sie bei der Koordination von Lieferungen schnell die passenden Kontakt- und Fahrzeugdaten.",
+        "points": [
+          "Legen Sie Fahrerprofile mit Kontaktdaten und Fahrzeugnummer an.",
+          "Prüfen Sie den Status jedes Fahrers direkt in der Liste.",
+          "Suchen, bearbeiten oder entfernen Sie Fahrereinträge, wenn sich Ihr Team verändert."
+        ],
+        "imageAlt": "Fahrerverwaltung mit Spalten für Fahrzeugnummer, Kontakt und Status"
+      },
+      "waiters": {
+        "title": "Servicepersonal verwalten",
+        "description": "Legen Sie individuelle Konten für Ihr Serviceteam an. Die Übersicht zeigt die Namen der Mitarbeitenden und ihre E-Mail-Adressen für die Anmeldung.",
+        "points": [
+          "Erstellen Sie Konten für neue Mitarbeitende im Service.",
+          "Suchen Sie nach vorhandenen Konten und prüfen Sie die zugehörigen E-Mail-Adressen.",
+          "Aktualisieren Sie Kontodaten oder entfernen Sie Konten ausgeschiedener Mitarbeitender."
+        ],
+        "imageAlt": "Verwaltung des Servicepersonals mit Kontoliste und Schaltfläche zum Hinzufügen"
+      },
+      "analytics": {
+        "title": "Analytics",
+        "description": "Die Analytics-Übersicht und die Detailberichte zeigen umsatzstarke Zeiten, beliebte Produkte, wiederkehrende Kunden und gut gebuchte Zeiten.",
+        "points": [
+          "Die Übersicht zeigt Umsatz, Bestellzahl, durchschnittlichen Bestellwert, Umsatz nach Stunde oder Tag und beliebte Produkte.",
+          "Der Bericht zu Umsatz und Bestellungen zeigt Verkäufe nach Wochentag, Stoßzeiten, Bestell- und Zahlungsarten sowie Trinkgelder, Rabatte und Bestellstatus.",
+          "Die Produktanalyse ordnet Gerichte nach verkaufter Menge oder Umsatz und hebt Veränderungen hervor.",
+          "Die Kundenanalyse unterscheidet neue und wiederkehrende Kunden und zeigt Wiederbestellrate, durchschnittliche Ausgaben und Bestellhäufigkeit.",
+          "Die Reservierungsanalyse zeigt bestätigte, offene und abgelehnte Buchungen, Gästezahlen und die Verteilung nach Datum, Wochentag und Uhrzeit."
+        ],
+        "screenshots": [
+          "Analytics-Übersicht",
+          "Umsatz und Bestellungen",
+          "Produktanalyse",
+          "Kundenanalyse",
+          "Reservierungsanalyse"
+        ]
+      },
+      "menu": {
+        "title": "Speisekartenverwaltung",
+        "description": "Halten Sie Ihre digitale Speisekarte direkt im Portal aktuell.",
+        "points": [
+          "Passen Sie Preise und Verfügbarkeit bei Änderungen an.",
+          "Ordnen Sie Produkte Kategorien zu und pflegen Sie Varianten und Extras.",
+          "Aktualisieren Sie Produktfotos, Beschreibungen und Allergenhinweise."
+        ],
+        "imageAlt": "Vorschau der Liefro-Speisekartenverwaltung"
       }
     }
   },

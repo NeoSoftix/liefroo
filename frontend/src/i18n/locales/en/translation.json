@@ -1911,90 +1911,75 @@
   },
   "menuManagement": {
     "seo": {
-      "title": "Customer Portal for Modern Restaurants",
-      "description": "Easily manage menus, prices, categories, and updates from one platform while improving customer experience and restaurant efficiency."
+      "title": "Liefro Customer Portal for Restaurants",
+      "description": "Track sales and orders, manage your delivery and service teams, review analytics, and update your menu in the Liefro customer portal."
     },
     "hero": {
-      "badge": "Customer Portal",
-      "headingLine1": "Customer",
-      "headingLine2": "Portal",
-      "description": "Change items, prices, photos, modifiers, and availability from one dashboard — synced to web, app, and POS. Multiple menus, time rules, and promos without waiting on a developer.",
-      "checklist": {
-        "realTimeUpdates": "Real-time menu updates",
-        "availability": "Availability & pricing control",
-        "modifiers": "Modifiers, allergens & dietary info",
-        "multiLocation": "Multi-location & multi-menu support"
+      "badge": "Customer portal",
+      "headingLine1": "Your restaurant operations",
+      "headingLine2": "in one portal",
+      "description": "Track sales and orders, manage your delivery and service teams, review analytics, and update your menu in the Liefro customer portal.",
+      "cta": "Explore the dashboard"
+    },
+    "navigation": "Customer portal features",
+    "sections": {
+      "dashboard": {
+        "title": "Dashboard",
+        "description": "Start with an overview of restaurant activity. The dashboard brings together the figures you check during a shift and gives you quick access to common tasks.",
+        "points": [
+          "Check total sales, order count, customer count and average order value.",
+          "Switch between today, yesterday, this week and the monthly view to see how sales change.",
+          "Review order statuses, recent orders and popular items, then jump to order management."
+        ],
+        "imageAlt": "Restaurant dashboard with sales figures, a sales chart and order statuses"
       },
-      "cta": "See How It Works",
-      "features": {
-        "realTime": "Real-time Updates",
-        "pricing": "Pricing & Availability",
-        "modifiers": "Modifiers & Add-ons",
-        "multiLocation": "Multi-Location Support",
-        "multiMenu": "Multiple Menus"
-      }
-    },
-    "featureGrid": {
-      "items": {
-        "realTime": {
-          "title": "Real-time Updates",
-          "desc": "Instant changes across all channels."
-        },
-        "pricing": {
-          "title": "Pricing & Availability",
-          "desc": "Control prices and availability with ease."
-        },
-        "modifiers": {
-          "title": "Modifiers & Add-ons",
-          "desc": "Manage options, allergens & dietary preferences."
-        },
-        "multiLocation": {
-          "title": "Multi-Location Support",
-          "desc": "Handle multiple outlets from one dashboard."
-        },
-        "multiMenu": {
-          "title": "Multiple Menus",
-          "desc": "Create menus for different times, zones or brands."
-        }
-      }
-    },
-    "process": {
-      "eyebrow": "How It Works",
-      "heading": "Manage your menu in minutes.",
-      "steps": {
-        "addItems": {
-          "title": "Add Items",
-          "desc": "Add or import your menu items and photos."
-        },
-        "setRules": {
-          "title": "Set Rules",
-          "desc": "Set availability, timing, and location rules."
-        },
-        "customize": {
-          "title": "Customize",
-          "desc": "Add modifiers, allergens, and dietary info."
-        },
-        "publish": {
-          "title": "Publish",
-          "desc": "Publish and sync to web, app & POS."
-        },
-        "update": {
-          "title": "Update Anytime",
-          "desc": "Make changes anytime, instantly everywhere."
-        }
-      }
-    },
-    "dashboard": {
-      "eyebrow": "Powerful Dashboard",
-      "headingLine1": "One dashboard.",
-      "headingLine2": "Total control.",
-      "description": "From items to promotions, manage everything from a single, easy-to-use dashboard designed for restaurants of any size.",
-      "cta": "Explore Dashboard",
-      "benefits": {
-        "dragDrop": "Drag & drop reordering",
-        "bulkEdits": "Bulk updates & quick edits",
-        "search": "Smart search & filters",
-        "insights": "Detailed performance insights"
+      "drivers": {
+        "title": "Driver Management",
+        "description": "Keep delivery driver records in one searchable list so you can find contact and vehicle details when coordinating deliveries.",
+        "points": [
+          "Add drivers and record their contact details and vehicle numbers.",
+          "Check each driver’s status directly in the list.",
+          "Search the list and update or remove driver records as your team changes."
+        ],
+        "imageAlt": "Driver Management screen with vehicle, contact and status columns"
+      },
+      "waiters": {
+        "title": "Waiter Management",
+        "description": "Create and maintain individual accounts for your front-of-house team. The waiter list keeps staff names and sign-in email addresses together.",
+        "points": [
+          "Create an account when a waiter joins the team.",
+          "Search for existing accounts and review the associated email addresses.",
+          "Update account details or remove accounts when staff leave."
+        ],
+        "imageAlt": "Waiter Management screen with an account list and an Add Waiter button"
+      },
+      "analytics": {
+        "title": "Analytics",
+        "description": "Use the Analytics overview and detailed reports to see when sales peak, which products drive revenue, how often guests return and when reservations are busiest.",
+        "points": [
+          "Overview shows revenue, order count, average order value, hourly or daily sales, and top products.",
+          "Sales & Orders breaks down sales by weekday, busy periods, order type and payment method. It also shows tips, discounts and order status.",
+          "Product Analytics ranks dishes by units sold or sales value and highlights changes in performance.",
+          "Customer Analytics separates new and returning customers and shows repeat rate, average spend and order frequency.",
+          "Reservation Analytics shows accepted, pending and declined bookings, guest counts and booking patterns by day, weekday and hour."
+        ],
+        "screenshots": [
+          "Analytics overview",
+          "Sales & Orders",
+          "Product Analytics",
+          "Customer Analytics",
+          "Reservation Analytics"
+        ]
+      },
+      "menu": {
+        "title": "Menu management",
+        "description": "Keep your digital menu current from the portal.",
+        "points": [
+          "Update prices and availability when items change.",
+          "Organize products into categories and manage variants and extras.",
+          "Maintain product photos, descriptions and allergen information."
+        ],
+        "imageAlt": "Liefro menu management preview"
       }
     }
   },
