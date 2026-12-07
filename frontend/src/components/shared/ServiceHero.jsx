@@ -24,6 +24,7 @@ export default function ServiceHero({
   features = [],
   featuresGridClassName = "grid-cols-2 md:grid-cols-4",
   image,
+  compactImage = false,
 }) {
   const hasImage = !!image;
   const goToSection = useGoToSection();
@@ -58,7 +59,7 @@ export default function ServiceHero({
         className={`relative max-w-7xl mx-auto px-6 w-full`}
       >
         {hasImage ? (
-          <div className="grid lg:grid-cols-[1fr_1.15fr] gap-10 lg:gap-16 items-stretch text-left">
+          <div className={compactImage ? "grid grid-cols-1 items-center gap-6 text-left sm:gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:gap-12" : "grid lg:grid-cols-[1fr_1.15fr] gap-10 lg:gap-16 items-stretch text-left"}>
             {/* Left side content */}
             <div className="space-y-4 sm:space-y-5">
               <span className="text-red-600 font-bold tracking-[0.2em] uppercase text-xs sm:text-sm">
@@ -117,13 +118,13 @@ export default function ServiceHero({
             </div>
 
             {/* Right side image */}
-            <div className="relative flex items-center justify-center lg:justify-end w-full h-full min-h-[360px] sm:min-h-[420px] lg:min-h-[480px]">
+            <div className={compactImage ? "relative min-w-0 w-full" : "relative flex items-center justify-center lg:justify-end w-full h-full min-h-[360px] sm:min-h-[420px] lg:min-h-[480px]"}>
               <motion.img
-                animate={{ y: [0, -8, 0] }}
+                animate={compactImage ? undefined : { y: [0, -8, 0] }}
                 transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                 src={image}
                 alt={headingLine1}
-                className="relative z-10 w-full h-full lg:w-[100%] lg:max-w-none object-contain"
+                className={compactImage ? "block h-auto w-full rounded-xl border border-gray-200 bg-white shadow-md" : "relative z-10 w-full h-full lg:w-[100%] lg:max-w-none object-contain"}
               />
             </div>
           </div>
